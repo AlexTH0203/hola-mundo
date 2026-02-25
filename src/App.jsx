@@ -17,11 +17,11 @@ function App() {
         </a>
       </div>
       {/* Cambio 1: Color al título */}
-      <h1 style={{ color: '#61dafb' }}>Vite + React</h1>
+      <h1 style={{ color: '#61dafb' }}>Vite + React 2x</h1>
       
       <div className="card">
         {/* Cambio 2: Estilo leve al botón */}
-        <button 
+        <button  
           style={{ backgroundColor: '#242424', color: 'white', border: '1px solid #646cff' }}
           onClick={() => setCount((count) => count + 1)}
         >
